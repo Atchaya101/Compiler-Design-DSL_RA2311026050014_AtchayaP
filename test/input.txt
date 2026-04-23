@@ -1,0 +1,5 @@
+START
+a = 5
+b = a + 10
+PRINT b
+END

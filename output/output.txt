@@ -1,0 +1,15 @@
+Assignment
+AST Node Created: Assignment
+Intermediate Code Generated: t = expr
+Assignment
+AST Node Created: Assignment
+Intermediate Code Generated: t = expr
+Print Statement
+Semantic Analysis: Variable 'b' is valid
+AST Node Created: Print
+
+--- Compilation Phases ---
+Parsing Successful
+AST Constructed Successfully
+Semantic Analysis Completed
+Intermediate Code Generated
