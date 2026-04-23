@@ -149,7 +149,8 @@ Intermediate Code Generation
 
 ## 👤 Author
 
-**Name:** Atchaya
+**Name:** Atchaya P
+
 **Register Number:** RA2311026050014
 
 ---
